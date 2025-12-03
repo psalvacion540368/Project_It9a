@@ -52,10 +52,10 @@ Route::get('contact', function () {
 });
 
 Route::get('adminlogin', function () {
-    return view('admin/index');
+    return view('admin/login');
 });
 
-Route::get('dmin/dashboard', function () {
+Route::get('admin/dashboard', function () {
     return view('admin/dashboard');
 });
 Route::get('dashboard', function () {
